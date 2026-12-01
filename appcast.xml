@@ -1,0 +1,78 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>CodexQR</title>
+        <item>
+            <title>26.12.1</title>
+            <pubDate>Mon, 30 Nov 2026 19:50:18 +0100</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>26.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>Codex QR 26.12.1</h3>
+                <p>Mirror image for the camera; the app offers to restart after you change the language; scan a code from the clipboard; a picture with several codes now shows all of them (Pro); clearer titles for PIX and SEPA codes; WhatsApp codes work with any number format; small fixes.</p>
+            ]]></description>
+            <enclosure url="https://api.codexqr.com/download/codexqrmac" length="5753331" type="application/octet-stream" sparkle:edSignature="9eBv4zxCO6tPJGV8kX+MRC1TTNnA8rsiQUQZv/8/qiQnDAr1iAix9cfWkZGYdNyV/aJRUSgff8RojI1kByI+Bg=="/>
+        </item>
+        <item>
+            <title>26.12</title>
+            <pubDate>Mon, 30 Nov 2026 15:14:00 +0100</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>26.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>Codex QR 26.12</h3>
+                <ul>
+                    <li><b>Design your QR codes:</b> shapes, colors, a logo and frames. Try it for free, save it with Pro.</li>
+                    <li><b>Styles from your photo:</b> 15 styles that turn a picture into a code that scans. Try them for free, save with Pro.</li>
+                    <li><b>Scan from a PDF (Pro):</b> read every code in a PDF, page by page.</li>
+                    <li><b>Check this link before you open it:</b> before a scanned link opens, see the real site name and any warning signs.</li>
+                    <li><b>A clearer scan result:</b> WiFi, contacts, events and product codes in plain rows, with one main button.</li>
+                    <li><b>Search the codes you scanned (Pro):</b> type a few words to find a code again.</li>
+                    <li><b>Brand logos in the Create menu:</b> WhatsApp, Spotify, Instagram and more show their own logo.</li>
+                    <li><b>All-day events:</b> an event code can now last the whole day.</li>
+                    <li><b>A new look:</b> a cleaner home and pages. Choose light or dark in Settings.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://api.codexqr.com/download/codexqrmac" length="5661190" type="application/octet-stream" sparkle:edSignature="L8V7rE6UH+vquhVAhSB8prRD/VnwwpSv33Z7jMnkcc6ncpo4EkNZw5PH+6rmIyMkoraYRQx9wUPdWNQblD7PBQ=="/>
+        </item>
+        <item>
+            <title>1.9</title>
+            <pubDate>Tue, 15 Sep 2026 23:11:07 +0200</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>CodexQR 1.9</h3>
+                <ul>
+                    <li><b>Drag &amp; drop to scan:</b> drop an image anywhere in the window, a screenshot, a file or a picture from your browser. The scan starts by itself.</li>
+                    <li>QR codes inside images are recognized more reliably.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://api.codexqr.com/download/codexqrmac" length="4234735" type="application/octet-stream" sparkle:edSignature="gx+e5na6pPqk3RxKYTq9gLZFlAB2wZeykUC5m2PXu/u1SGEQVfgmbaSoNQvGF3EpJMIrChkG9f7JEPObdyaHCw=="/>
+        </item>
+        <item>
+            <title>1.8</title>
+            <pubDate>Tue, 21 Jul 2026 00:07:34 +0200</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>CodexQR 1.8</h3>
+                <ul>
+                    <li><b>Generate a WiFi QR code from your current network</b> — one click on “Use Current Network” fills the network name and password automatically.</li>
+                    <li>Reliability improvements for WiFi features.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://api.codexqr.com/download/codexqrmac" length="3481094" type="application/octet-stream" sparkle:edSignature="11tYYAv4SetWJOOjx4tA8Gndhsj2yorn4Kkzp5Y8XN+nXDkg3XW2s7AAST4NSckIDHOYtGI5Iq8vRMIr8cKRCw=="/>
+        </item>
+        <item>
+            <title>1.7</title>
+            <pubDate>Sat, 18 Jul 2026 00:27:28 +0200</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://api.codexqr.com/download/codexqrmac" length="3475444" type="application/octet-stream" sparkle:edSignature="wl+KFGwY7XVUq6jFqe59NgIfr1sO038bEQ3SvlWpvEA93vzy7On1MITbNxpS/tXc3YxzVkWPNPHi1MqzuOxRCg=="/>
+        </item>
+    </channel>
+</rss>
